@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LEFUL College（リフルカレッジ） | 大和市で学ぶ 強度行動障害・行動援護の研修</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans: ['"Noto Sans JP"', 'sans-serif'] },
+          colors: {
+            beige: { 50: '#faf8f5', 100: '#f5f0eb', 200: '#ebe4dc' },
+            accent: { DEFAULT: '#d4a574', light: '#e8d4c4' },
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    body { font-size: 16px; line-height: 1.8; }
+    @media (min-width: 768px) { body { font-size: 17px; } }
+    .card-soft { box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+    .btn-primary { border-radius: 24px; padding: 0.75rem 1.5rem; background: #2d3748; color: white; font-weight: 600; transition: background 0.2s; }
+    .btn-primary:hover { background: #1a202c; }
+    .btn-outline { border-radius: 24px; padding: 0.75rem 1.5rem; border: 2px solid #2d3748; color: #2d3748; font-weight: 600; transition: all 0.2s; }
+    .btn-outline:hover { background: #faf8f5; }
+    .card { border-radius: 24px; border: 1px solid #ebe4dc; background: white; box-shadow: 0 1px 3px rgba(0,0,0,0.05); display: flex; flex-direction: column; }
+    .card-recommended { position: relative; }
+    .ribbon { position: absolute; top: 0; left: 0; background: linear-gradient(135deg, #d4a574 0%, #e8b898 100%); color: white; font-size: 11px; font-weight: 700; padding: 8px 20px; border-radius: 0 0 24px 0; letter-spacing: 0.05em; }
+    .section-tag { font-size: 11px; letter-spacing: 0.15em; color: #d4a574; font-weight: 600; margin-bottom: 0.5rem; }
+    .badge-metric { background: linear-gradient(135deg, #f5f0eb 0%, #ebe4dc 100%); border: 1px solid #e8d4c4; border-radius: 24px; padding: 1rem 1.5rem; }
+    .hero-gradient-overlay { background: linear-gradient(to bottom, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.85) 40%, rgba(250,248,245,0.98) 100%); }
+    .hero-text-gradient { background: linear-gradient(135deg, #c4956a 0%, #d4a574 30%, #b8865b 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+    .hero-cta-bar { background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%); transition: all 0.3s ease; }
+    .hero-cta-bar:hover { background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(45, 55, 72, 0.25); }
+  </style>
+</head>
+<body class="min-h-screen bg-white text-[#2d3748] font-sans antialiased">
+  <!-- Header -->
+  <header class="sticky top-0 z-30 bg-white/95 backdrop-blur-sm border-b border-beige-200">
+    <div class="mx-auto max-w-6xl px-4 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-6">
+        <div class="font-bold tracking-tight text-[#2d3748] text-xl">LEFUL College<span class="text-sm font-normal text-[#718096]">（リフルカレッジ）</span></div>
+        <span class="text-sm text-[#718096] hidden sm:inline">本日 <span id="todayCount">127</span> 人が閲覧</span>
+      </div>
+      <div class="flex gap-3">
+        <a href="#contact" class="btn-outline text-sm py-2 px-4">LINEで問い合わせ</a>
+        <a href="#courses" class="btn-primary text-sm py-2 px-4">コースを見る</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- 1) ファーストビュー - おしゃれスタート画面 -->
+  <section class="relative min-h-[85vh] md:min-h-[90vh] flex flex-col justify-end overflow-hidden bg-beige-100">
+    <div class="absolute inset-0">
+      <img src="/photos/hero.png" alt="" class="absolute inset-0 w-full h-full object-cover scale-105" onerror="this.style.display='none'">
+      <div class="absolute inset-0 bg-gradient-to-b from-white/20 via-transparent to-black/25" aria-hidden></div>
+    </div>
+    <div class="absolute inset-0 hero-gradient-overlay" aria-hidden></div>
+    <div class="relative z-10 mx-auto max-w-6xl w-full px-4 pb-16 md:pb-24 pt-32 md:pt-40">
+      <div class="grid md:grid-cols-2 gap-10 items-end">
+        <div class="backdrop-blur-md bg-white/25 rounded-2xl p-6 md:p-8 border border-white/40 shadow-lg">
+          <p class="inline-block px-4 py-1.5 rounded-full bg-accent/90 text-white text-sm font-bold mb-4">🎉 受講生50人突破！</p>
+          <p class="text-sm md:text-base text-[#4a5568] tracking-wide mb-3">現場の「困った」を、チームで再現できる支援へ。</p>
+          <h1 class="text-2xl md:text-3xl lg:text-4xl font-bold tracking-tight text-[#2d3748] leading-tight">
+            大和市で学ぶ｜<span class="hero-text-gradient">強度行動障害・行動援護</span>の研修
+          </h1>
+          <p class="mt-6 text-[15px] md:text-base text-[#4a5568] leading-[1.85]">
+            理解→アセスメント→環境調整→支援手順の型に落とし込み、現場で使えるテンプレ付き。対面・オンライン（Zoom）にも対応。
+          </p>
+          <div class="mt-8 flex flex-wrap gap-4">
+            <a href="#contact" class="hero-cta-bar inline-flex items-center gap-2 rounded-full px-8 py-4 text-white font-semibold text-base">LINEで直近の日程を問い合わせる</a>
+            <a href="#courses" class="inline-flex items-center gap-2 rounded-full px-8 py-4 border-2 border-[#2d3748] text-[#2d3748] font-semibold text-base hover:bg-white/90 transition-all">コースを見る</a>
+          </div>
+          <div class="mt-6 flex flex-wrap items-center gap-6 text-sm text-[#718096]">
+            <span class="inline-flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span>今 <span id="liveCount">8</span> 人が閲覧中</span>
+            <span>本日 <span id="todayCount">127</span> 人が閲覧</span>
+          </div>
+          <p class="mt-4 text-xs text-[#718096]">※開催形式・日程・修了要件は募集要項にてご案内します。</p>
+        </div>
+        <div class="flex gap-3 md:gap-4 justify-end">
+          <div class="flex-1 max-w-[140px] md:max-w-[180px] rounded-2xl overflow-hidden shadow-lg border-2 border-white/50 aspect-[3/4]">
+            <img src="/photos/practice.png" alt="" class="w-full h-full object-cover" onerror="this.style.display='none'">
+          </div>
+          <div class="flex-1 max-w-[140px] md:max-w-[180px] rounded-2xl overflow-hidden shadow-lg border-2 border-white/50 aspect-[3/4]">
+            <img src="/photos/groupwork.png" alt="" class="w-full h-full object-cover" onerror="this.style.display='none'">
+          </div>
+          <div class="flex-1 max-w-[140px] md:max-w-[180px] rounded-2xl overflow-hidden shadow-lg border-2 border-white/50 aspect-[3/4]">
+            <img src="/photos/instructor.png" alt="" class="w-full h-full object-cover" onerror="this.style.display='none'">
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 信頼指標（ブランド＋実績） -->
+  <section class="relative py-16 md:py-20 overflow-hidden">
+    <div class="absolute inset-0 bg-gradient-to-b from-beige-50 via-white to-beige-50" aria-hidden></div>
+    <div class="relative mx-auto max-w-4xl px-4 text-center">
+      <p class="text-4xl md:text-5xl lg:text-6xl font-bold tracking-tight hero-text-gradient">LEFUL College</p>
+      <p class="mt-2 text-lg text-[#718096]">（リフルカレッジ）</p>
+      <div class="mt-12 flex flex-wrap justify-center gap-8 md:gap-12">
+        <div class="flex items-center gap-3">
+          <span class="text-2xl text-accent" aria-hidden>✦</span>
+          <div class="text-left">
+            <p class="text-xl md:text-2xl font-bold text-[#2d3748]">受講満足度 97.3%</p>
+            <p class="text-sm text-[#718096]">※研修アンケートより</p>
+          </div>
+          <span class="text-2xl text-accent" aria-hidden>✦</span>
+        </div>
+        <div class="flex items-center gap-3">
+          <span class="text-2xl text-accent" aria-hidden>✦</span>
+          <div class="text-left">
+            <p class="text-xl md:text-2xl font-bold text-[#2d3748]">修了証 所定要件達成者へ発行</p>
+            <p class="text-sm text-[#718096]">※要件は募集要項に準拠</p>
+          </div>
+          <span class="text-2xl text-accent" aria-hidden>✦</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 受講のイメージ（写真ギャラリー） -->
+  <section class="bg-white py-16 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#2d3748] text-center">受講のイメージ</h2>
+      <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <div class="rounded-[24px] overflow-hidden card-soft bg-beige-100 aspect-square relative">
+          <img src="/photos/lecture.png" alt="座学の様子" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+          <div class="absolute inset-0 flex flex-col justify-end p-4 z-10">
+            <div class="bg-white/95 rounded-xl px-3 py-2">
+              <p class="text-xs font-semibold text-[#2d3748]">座学の様子</p>
+              <p class="text-[10px] text-[#718096]">講義・スライド</p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-[24px] overflow-hidden card-soft bg-beige-100 aspect-square relative">
+          <img src="/photos/practice.png" alt="演習・実践" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+          <div class="absolute inset-0 flex flex-col justify-end p-4 z-10">
+            <div class="bg-white/95 rounded-xl px-3 py-2">
+              <p class="text-xs font-semibold text-[#2d3748]">演習・実践</p>
+              <p class="text-[10px] text-[#718096]">手順書作成など</p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-[24px] overflow-hidden card-soft bg-beige-100 aspect-square relative">
+          <img src="/photos/groupwork.png" alt="グループワーク" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+          <div class="absolute inset-0 flex flex-col justify-end p-4 z-10">
+            <div class="bg-white/95 rounded-xl px-3 py-2">
+              <p class="text-xs font-semibold text-[#2d3748]">グループワーク</p>
+              <p class="text-[10px] text-[#718096]">ケース検討</p>
+            </div>
+          </div>
+        </div>
+        <div class="rounded-[24px] overflow-hidden card-soft bg-beige-100 aspect-square relative">
+          <img src="/photos/instructor.png" alt="講師の指導" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+          <div class="absolute inset-0 flex flex-col justify-end p-4 z-10">
+            <div class="bg-white/95 rounded-xl px-3 py-2">
+              <p class="text-xs font-semibold text-[#2d3748]">講師の指導</p>
+              <p class="text-[10px] text-[#718096]">個別アドバイス</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- 1日の流れ（イメージ） -->
+      <div class="mt-12 rounded-[24px] border border-beige-200 bg-beige-50 p-6 md:p-8">
+        <h3 class="text-lg font-semibold text-[#2d3748] text-center">1日の流れ（例：対面の場合）</h3>
+        <div class="mt-6 flex flex-wrap justify-center gap-3 md:gap-6">
+          <div class="flex items-center gap-2">
+            <span class="rounded-full bg-accent/20 px-3 py-1 text-sm font-semibold text-[#2d3748]">9:00</span>
+            <span class="text-sm text-[#4a5568]">受付</span>
+          </div>
+          <span class="text-beige-200 hidden md:inline">→</span>
+          <div class="flex items-center gap-2">
+            <span class="rounded-full bg-accent/20 px-3 py-1 text-sm font-semibold text-[#2d3748]">9:30</span>
+            <span class="text-sm text-[#4a5568]">座学</span>
+          </div>
+          <span class="text-beige-200 hidden md:inline">→</span>
+          <div class="flex items-center gap-2">
+            <span class="rounded-full bg-accent/20 px-3 py-1 text-sm font-semibold text-[#2d3748]">12:00</span>
+            <span class="text-sm text-[#4a5568]">休憩</span>
+          </div>
+          <span class="text-beige-200 hidden md:inline">→</span>
+          <div class="flex items-center gap-2">
+            <span class="rounded-full bg-accent/20 px-3 py-1 text-sm font-semibold text-[#2d3748]">13:00</span>
+            <span class="text-sm text-[#4a5568]">演習</span>
+          </div>
+          <span class="text-beige-200 hidden md:inline">→</span>
+          <div class="flex items-center gap-2">
+            <span class="rounded-full bg-accent/20 px-3 py-1 text-sm font-semibold text-[#2d3748]">16:00</span>
+            <span class="text-sm text-[#4a5568]">終了</span>
+          </div>
+        </div>
+        <p class="mt-4 text-xs text-[#718096] text-center">※日程・時間はコースにより異なります。詳細は募集要項をご確認ください。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2) こんなお悩みありませんか？ -->
+  <section id="worries-section" class="relative bg-beige-50 py-16 md:py-20 overflow-hidden">
+    <div id="worries-photo" class="worries-photo absolute right-0 top-1/2 -translate-y-1/2 w-40 sm:w-52 md:w-64 lg:w-72 transition-all duration-700 ease-out pointer-events-none -translate-x-full opacity-0">
+      <div class="aspect-[3/4] rounded-l-[80px] overflow-hidden shadow-[8px_0_24px_rgba(0,0,0,0.12)] border-l-4 border-white/80">
+        <img src="/photos/cutout/worries.png" alt="" class="w-full h-full object-cover object-left" onerror="if(this.src.includes('worries.png')){this.src='/photos/instructor.png';this.onerror=null}else{this.style.display='none'}">
+      </div>
+    </div>
+    <div class="mx-auto max-w-6xl px-4 relative z-10 sm:pr-52 md:pr-64 lg:pr-72">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#2d3748] text-center">こんなお悩みありませんか？</h2>
+      <div class="mt-10 grid md:grid-cols-2 gap-4 max-w-2xl mx-auto">
+        <div class="card p-6">
+          <p class="text-[#4a5568] leading-[1.85]">支援が属人化していて、引き継ぐと崩れる</p>
+        </div>
+        <div class="card p-6">
+          <p class="text-[#4a5568] leading-[1.85]">「危険回避」「外出支援」で現場が不安定になる</p>
+        </div>
+        <div class="card p-6">
+          <p class="text-[#4a5568] leading-[1.85]">行動の背景理解が曖昧で、対応が場当たりになる</p>
+        </div>
+        <div class="card p-6">
+          <p class="text-[#4a5568] leading-[1.85]">チームで統一した支援手順を作りたい</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3) LEFUL Collegeが選ばれる理由 -REASON- -->
+  <section id="reasons" class="bg-white py-16 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <p class="section-tag text-center">- REASON -</p>
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#2d3748] text-center">LEFUL College（リフルカレッジ）が選ばれる理由</h2>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="card p-8">
+          <div class="rounded-[24px] bg-beige-100 w-12 h-12 flex items-center justify-center mb-4 text-accent">1</div>
+          <h3 class="text-lg font-semibold text-[#2d3748]">現場研修に主軸</h3>
+          <p class="mt-4 text-[#4a5568] leading-[1.85]">強度行動障害・同行援護など、現場に直結する研修を中心に運営。</p>
+        </div>
+        <div class="card p-8">
+          <div class="rounded-[24px] bg-beige-100 w-12 h-12 flex items-center justify-center mb-4 text-accent">2</div>
+          <h3 class="text-lg font-semibold text-[#2d3748]">受講しやすいエリア</h3>
+          <p class="mt-4 text-[#4a5568] leading-[1.85]">大和市（大和駅／高座渋谷駅）・町田市金森など、学ぶ人に寄り添った教室運営。</p>
+        </div>
+        <div class="card p-8">
+          <div class="rounded-[24px] bg-beige-100 w-12 h-12 flex items-center justify-center mb-4 text-accent">3</div>
+          <h3 class="text-lg font-semibold text-[#2d3748]">対面／オンラインを選べる</h3>
+          <p class="mt-4 text-[#4a5568] leading-[1.85]">（リ）対面、（オ）オンライン（Zoom）、（両）対面・オンラインの表記で案内。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4) コース紹介 -PRICE- -->
+  <section id="courses" class="bg-beige-50 py-16 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <p class="section-tag text-center">- PRICE -</p>
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#2d3748] text-center">目標に合わせて選べる受講コース</h2>
+      <div class="mt-12 grid lg:grid-cols-3 gap-6">
+        <div class="card card-recommended p-8 min-h-[380px]">
+          <span class="ribbon">RECOMMEND</span>
+          <h3 class="text-lg font-semibold text-[#2d3748] mt-2">強度行動障害 従事者養成研修（基礎・実践）</h3>
+          <div class="mt-6 space-y-2">
+            <p class="text-sm font-semibold text-[#2d3748]">◇基礎のみ　19,000円（税別）</p>
+            <p class="text-xs text-[#718096] pl-4">【内訳】15,800円＋テキスト代3,200円</p>
+            <p class="text-sm font-semibold text-[#2d3748]">◇実践のみ　16,000円（税別）</p>
+            <p class="text-xs text-[#718096] pl-4">※基礎のテキストを使用</p>
+            <p class="text-sm font-semibold text-[#2d3748]">◇基礎＋実践　34,000円（税別）</p>
+          </div>
+          <p class="mt-6 text-sm font-medium text-[#2d3748]">講座の内容</p>
+          <ul class="mt-2 text-[#4a5568] text-sm space-y-1 leading-relaxed">
+            <li>・基礎・実践を学ぶことで自閉症への理解が深まります</li>
+            <li>・現場の「リアル」が伝わる内容になっています</li>
+            <li>・放課後デイサービスなどの配置加算の対象にも（市区町村で差あり）</li>
+          </ul>
+          <div class="mt-auto pt-8">
+            <a href="#contact" class="btn-primary inline-flex w-full justify-center">LINEで問い合わせる</a>
+          </div>
+        </div>
+        <div class="card p-8 min-h-[380px]">
+          <h3 class="text-lg font-semibold text-[#2d3748]">行動援護従事者養成研修（基礎＋実践）</h3>
+          <p class="mt-6 text-lg font-bold text-[#2d3748]">オンライン（Zoom）等</p>
+          <p class="mt-1 text-sm text-[#718096]">※形式は募集要項にてご案内</p>
+          <p class="mt-6 text-sm font-medium text-[#2d3748]">対象</p>
+          <p class="mt-1 text-[#4a5568] leading-relaxed text-sm">行動援護に関わる方／危険回避や外出支援の基礎を固めたい方</p>
+          <ul class="mt-4 text-[#4a5568] text-sm space-y-1">
+            <li>・外出・移動場面の支援</li>
+            <li>・リスクの見立て、手順化</li>
+          </ul>
+          <div class="mt-auto pt-8">
+            <a href="#contact" class="btn-primary inline-flex w-full justify-center">LINEで問い合わせる</a>
+          </div>
+        </div>
+        <div class="card p-8 min-h-[380px]">
+          <h3 class="text-lg font-semibold text-[#2d3748]">外出支援 事例講座（実地）</h3>
+          <p class="mt-6 text-2xl font-bold text-[#2d3748]">各回￥4,000</p>
+          <p class="mt-1 text-sm text-[#718096]">1日単位で申込可・テキスト代含む</p>
+          <p class="mt-6 text-sm font-medium text-[#2d3748]">内容</p>
+          <p class="mt-1 text-[#4a5568] leading-relaxed text-sm">座学＋実習。車/電車など複数シチュエーションでの外出支援を扱う</p>
+          <div class="mt-auto pt-8">
+            <a href="#contact" class="btn-primary inline-flex w-full justify-center">LINEで問い合わせる</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5) 受講の流れ -FLOW- -->
+  <section id="flow" class="bg-white py-16 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <p class="section-tag text-center">- FLOW -</p>
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#2d3748] text-center">受講の流れ</h2>
+      <div class="mt-12 grid md:grid-cols-4 gap-4">
+        <div class="card p-6">
+          <span class="text-sm font-semibold text-accent">STEP 1</span>
+          <p class="mt-3 font-semibold text-[#2d3748]">問い合わせ（LINEで希望コース選択）</p>
+        </div>
+        <div class="card p-6">
+          <span class="text-sm font-semibold text-accent">STEP 2</span>
+          <p class="mt-3 font-semibold text-[#2d3748]">日程・形式の案内（対面/オンライン）</p>
+        </div>
+        <div class="card p-6">
+          <span class="text-sm font-semibold text-accent">STEP 3</span>
+          <p class="mt-3 font-semibold text-[#2d3748]">申込み・受講</p>
+        </div>
+        <div class="card p-6">
+          <span class="text-sm font-semibold text-accent">STEP 4</span>
+          <p class="mt-3 font-semibold text-[#2d3748]">修了証発行（要件達成者）</p>
+        </div>
+      </div>
+      <p class="mt-6 text-sm text-[#718096] text-center">※修了要件は募集要項に準拠</p>
+    </div>
+  </section>
+
+  <!-- 6) 受講生の感想 -->
+  <section class="bg-white py-16 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#2d3748] text-center">LEFUL Collegeを選んで良かった！<br class="sm:hidden">受講生の感想</h2>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="card p-8">
+          <div class="rounded-full overflow-hidden bg-beige-200 w-16 h-16 flex items-center justify-center mx-auto mb-4 text-[#718096] relative">
+            <svg class="w-8 h-8 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            <img src="/photos/testimonials/testimonial-01.png" alt="Aさん" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+          </div>
+          <p class="text-[#4a5568] leading-[1.85] text-center">"演習で使ったテンプレをそのまま現場に持ち帰れました。支援手順の見直しに役立っています。"</p>
+          <p class="mt-4 text-center font-semibold text-[#2d3748]">Aさん</p>
+          <p class="text-sm text-[#718096] text-center">施設職員</p>
+        </div>
+        <div class="card p-8">
+          <div class="rounded-full overflow-hidden bg-beige-200 w-16 h-16 flex items-center justify-center mx-auto mb-4 text-[#718096] relative">
+            <svg class="w-8 h-8 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            <img src="/photos/testimonials/testimonial-02.png" alt="Bさん" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+          </div>
+          <p class="text-[#4a5568] leading-[1.85] text-center">"大和市で開催していたので通いやすかったです。事例ベースで学べたので理解が深まりました。"</p>
+          <p class="mt-4 text-center font-semibold text-[#2d3748]">Bさん</p>
+          <p class="text-sm text-[#718096] text-center">支援員</p>
+        </div>
+        <div class="card p-8">
+          <div class="rounded-full overflow-hidden bg-beige-200 w-16 h-16 flex items-center justify-center mx-auto mb-4 text-[#718096] relative">
+            <svg class="w-8 h-8 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M12 12c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm0 2c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4z"/></svg>
+            <img src="/photos/testimonials/testimonial-03.png" alt="Cさん" class="absolute inset-0 w-full h-full object-cover" onerror="this.style.display='none'">
+          </div>
+          <p class="text-[#4a5568] leading-[1.85] text-center">"チームで受講し、同じフォーマットで話せるようになりました。ケース検討の進め方が参考になりました。"</p>
+          <p class="mt-4 text-center font-semibold text-[#2d3748]">Cさん</p>
+          <p class="text-sm text-[#718096] text-center">管理者</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7) FAQ -->
+  <section id="faq" class="bg-white py-16 md:py-20">
+    <div class="mx-auto max-w-6xl px-4">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#2d3748] text-center">よくある質問</h2>
+      <div class="mt-12 grid md:grid-cols-3 gap-6">
+        <div class="card p-8">
+          <h3 class="font-bold text-[#2d3748]">Q. 大和市在住ではないですが受講できますか？</h3>
+          <p class="mt-4 text-[#4a5568] leading-[1.85]">A. 可能です。会場・オンライン含めて案内します（教室エリアは大和市等）。</p>
+        </div>
+        <div class="card p-8">
+          <h3 class="font-bold text-[#2d3748]">Q. オンラインはありますか？</h3>
+          <p class="mt-4 text-[#4a5568] leading-[1.85]">A. （オ）オンライン／Zoom表記の講座があります。</p>
+        </div>
+        <div class="card p-8">
+          <h3 class="font-bold text-[#2d3748]">Q. 料金はいくらですか？</h3>
+          <p class="mt-4 text-[#4a5568] leading-[1.85]">A. コースにより異なります。目安として「￥16,000より」「￥4,000」等の表示があります。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8) LINEで問い合わせ -->
+  <section id="contact" class="bg-beige-50 py-16 md:py-24">
+    <div class="mx-auto max-w-2xl px-4 text-center">
+      <h2 class="text-2xl md:text-3xl font-bold tracking-tight text-[#2d3748]">見学・日程相談だけでもOK</h2>
+      <p class="mt-6 text-[17px] text-[#4a5568] leading-[1.85]">
+        「どの研修が自分に合うか」から一緒に整理します。<br>
+        LINEで気軽にご相談ください。
+      </p>
+      <a href="https://line.me/R/ti/p/@YOUR_LINE_ID" target="_blank" rel="noopener noreferrer" class="mt-10 inline-flex items-center justify-center gap-3 w-full max-w-md mx-auto rounded-[24px] px-10 py-4 text-lg font-semibold text-white bg-[#06C755] hover:bg-[#05b34a] transition-colors">
+        <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63H17.61v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63H17.61v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.647 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg>
+        LINEで問い合わせ
+      </a>
+      <p class="mt-6 text-sm text-[#718096]">※LINE公式アカウントのURLに差し替えてください（@YOUR_LINE_ID）</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="border-t border-beige-200 bg-beige-50">
+    <div class="mx-auto max-w-6xl px-4 py-12 text-[#718096]">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+        <div>
+          <div class="font-semibold text-[#2d3748]">LEFUL College（リフルカレッジ）</div>
+          <div class="mt-2">© 2025 LEFUL College</div>
+        </div>
+        <div class="text-sm">
+          累計 <span id="totalCount">3,240</span> 人閲覧
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function() {
+      var today = new Date().toDateString();
+      var todayKey = 'lifull_today_' + today;
+      var todayCount = parseInt(localStorage.getItem(todayKey) || '127', 10);
+      todayCount += Math.floor(Math.random() * 3) + 1;
+      localStorage.setItem(todayKey, todayCount);
+      document.getElementById('todayCount').textContent = todayCount.toLocaleString();
+      document.getElementById('liveCount').textContent = Math.floor(Math.random() * 8) + 5;
+      var totalCount = parseInt(localStorage.getItem('lifull_total') || '3240', 10);
+      totalCount += 1;
+      localStorage.setItem('lifull_total', totalCount);
+      document.getElementById('totalCount').textContent = totalCount.toLocaleString();
+    })();
+    (function() {
+      var section = document.getElementById('worries-section');
+      var photo = document.getElementById('worries-photo');
+      if (section && photo) {
+        var ob = new IntersectionObserver(function(entries) {
+          if (entries[0].isIntersecting) {
+            photo.classList.remove('-translate-x-full', 'opacity-0');
+            photo.classList.add('translate-x-0', 'opacity-100');
+          }
+        }, { threshold: 0.2 });
+        ob.observe(section);
+      }
+    })();
+  </script>
+</body>
+</html>

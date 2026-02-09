@@ -1,0 +1,116 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto-sans), "Noto Sans JP", sans-serif;
+  --color-beige-50: #faf8f5;
+  --color-beige-100: #f5f0eb;
+  --color-beige-200: #ebe4dc;
+  --color-accent: #d4a574;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.8;
+  color: #2d3748;
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 17px;
+  }
+}
+
+.card-soft {
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.btn-primary {
+  border-radius: 24px;
+  padding: 0.75rem 1.5rem;
+  background: #2d3748;
+  color: white;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.btn-primary:hover {
+  background: #1a202c;
+}
+
+.btn-outline {
+  border-radius: 24px;
+  padding: 0.75rem 1.5rem;
+  border: 2px solid #2d3748;
+  color: #2d3748;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.btn-outline:hover {
+  background: #faf8f5;
+}
+
+.card {
+  border-radius: 24px;
+  border: 1px solid #ebe4dc;
+  background: white;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+}
+
+.card-recommended {
+  position: relative;
+}
+
+.ribbon {
+  position: absolute;
+  top: 0;
+  left: 0;
+  background: linear-gradient(135deg, #d4a574 0%, #e8b898 100%);
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 8px 20px;
+  border-radius: 0 0 24px 0;
+  letter-spacing: 0.05em;
+}
+
+.section-tag {
+  font-size: 11px;
+  letter-spacing: 0.15em;
+  color: #d4a574;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.badge-metric {
+  background: linear-gradient(135deg, #f5f0eb 0%, #ebe4dc 100%);
+  border: 1px solid #e8d4c4;
+  border-radius: 24px;
+  padding: 1rem 1.5rem;
+}
+
+/* ヒーロー・スタート画面用 */
+.hero-gradient-overlay {
+  background: linear-gradient(to bottom, rgba(255,255,255,0.3) 0%, rgba(255,255,255,0.85) 40%, rgba(250,248,245,0.98) 100%);
+}
+
+.hero-text-gradient {
+  background: linear-gradient(135deg, #c4956a 0%, #d4a574 30%, #b8865b 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.hero-cta-bar {
+  background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);
+  transition: all 0.3s ease;
+}
+
+.hero-cta-bar:hover {
+  background: linear-gradient(135deg, #1a202c 0%, #2d3748 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(45, 55, 72, 0.25);
+}
