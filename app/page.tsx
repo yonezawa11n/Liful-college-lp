@@ -286,7 +286,7 @@ export default function Page() {
                 <h3 className="text-lg font-semibold text-[#2d3748] mt-2">{c.title}</h3>
                 {"priceOptions" in c ? (
                   <div className="mt-6 space-y-2">
-                    {c.priceOptions.map((opt) => (
+                    {c.priceOptions?.map((opt) => (
                       <div key={opt.label}>
                         <p className="text-sm font-semibold text-[#2d3748]">◇{opt.label}　{opt.price}</p>
                         {opt.note && <p className="text-xs text-[#718096] pl-4">{opt.note}</p>}
