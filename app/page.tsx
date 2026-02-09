@@ -295,7 +295,7 @@ export default function Page() {
                   </div>
                 ) : (
                   <>
-                    <p className="mt-6 text-2xl font-bold text-[#2d3748]">{c.price}<span className="text-base font-normal">{c.priceSub || ""}</span></p>
+                    <p className="mt-6 text-2xl font-bold text-[#2d3748]">{c.price}<span className="text-base font-normal">{(c as { priceSub?: string }).priceSub ?? ""}</span></p>
                     <p className="mt-1 text-sm text-[#718096]">{c.priceNote}</p>
                     {c.target && (
                       <>
